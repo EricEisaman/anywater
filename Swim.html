@@ -77623,7 +77623,11 @@ vec3 sea(vec2 p,float clock,out vec3 normal,out float stress){
  stress+=surge*2.;
  return v;
 }`
-const shade=`// --- underwater_pro.glsl embedded ---
+const shade=`uniform float t;
+uniform vec3 extra;
+varying vec3 wp, norm;
+varying float foam;
+// --- underwater_pro.glsl embedded ---
 #define uTime t
 #define uSunDir sun
 #define uCamPos cameraPosition
