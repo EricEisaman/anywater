@@ -4,7 +4,7 @@
   "private": true,
   "description": "Ocean studies for Three.js, Blender and Unreal Engine",
   "scripts": {
-    "build": "python web/make_web.py && python web/make_match.py",
+    "build": "python web/make_web.py && python web/make_match.py && python web/make_swim.py",
     "test": "node tests/live.cjs && node tests/compare.cjs",
     "capture:matched": "node web/sync.cjs all",
     "film:titles": "cd film && node wipe.cjs && node trio.cjs",

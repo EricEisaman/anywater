@@ -9,7 +9,7 @@
 <script>/* LICENSE
 The MIT License
 
-Copyright Â© 2010-2025 three.js authors
+Copyright © 2010-2025 three.js authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -891,7 +891,7 @@ const RGBA_S3TC_DXT3_Format = 33778;
 const RGBA_S3TC_DXT5_Format = 33779;
 
 /**
- * PVRTC RGB compression in 4-bit mode. One block for each 4Ã—4 pixels.
+ * PVRTC RGB compression in 4-bit mode. One block for each 4×4 pixels.
  *
  * @type {number}
  * @constant
@@ -899,7 +899,7 @@ const RGBA_S3TC_DXT5_Format = 33779;
 const RGB_PVRTC_4BPPV1_Format = 35840;
 
 /**
- * PVRTC RGB compression in 2-bit mode. One block for each 8Ã—4 pixels.
+ * PVRTC RGB compression in 2-bit mode. One block for each 8×4 pixels.
  *
  * @type {number}
  * @constant
@@ -907,7 +907,7 @@ const RGB_PVRTC_4BPPV1_Format = 35840;
 const RGB_PVRTC_2BPPV1_Format = 35841;
 
 /**
- * PVRTC RGBA compression in 4-bit mode. One block for each 4Ã—4 pixels.
+ * PVRTC RGBA compression in 4-bit mode. One block for each 4×4 pixels.
  *
  * @type {number}
  * @constant
@@ -915,7 +915,7 @@ const RGB_PVRTC_2BPPV1_Format = 35841;
 const RGBA_PVRTC_4BPPV1_Format = 35842;
 
 /**
- * PVRTC RGBA compression in 2-bit mode. One block for each 8Ã—4 pixels.
+ * PVRTC RGBA compression in 2-bit mode. One block for each 8×4 pixels.
  *
  * @type {number}
  * @constant
@@ -18919,7 +18919,7 @@ class BufferGeometry extends EventDispatcher {
 		 *
 		 * Use `addGroup()` and `clearGroups()` to edit groups, rather than modifying this array directly.
 		 *
-		 * Every vertex and index must belong to exactly one group â€” groups must not share vertices or
+		 * Every vertex and index must belong to exactly one group — groups must not share vertices or
 		 * indices, and must not leave vertices or indices unused.
 		 *
 		 * @type {Array<Object>}
@@ -31220,21 +31220,21 @@ class DodecahedronGeometry extends PolyhedronGeometry {
 
 		const vertices = [
 
-			// (Â±1, Â±1, Â±1)
+			// (±1, ±1, ±1)
 			-1, -1, -1,	-1, -1, 1,
 			-1, 1, -1, -1, 1, 1,
 			1, -1, -1, 1, -1, 1,
 			1, 1, -1, 1, 1, 1,
 
-			// (0, Â±1/Ï†, Â±Ï†)
+			// (0, ±1/φ, ±φ)
 			0, - r, - t, 0, - r, t,
 			0, r, - t, 0, r, t,
 
-			// (Â±1/Ï†, Â±Ï†, 0)
+			// (±1/φ, ±φ, 0)
 			- r, - t, 0, - r, t, 0,
 			r, - t, 0, r, t, 0,
 
-			// (Â±Ï†, 0, Â±1/Ï†)
+			// (±φ, 0, ±1/φ)
 			- t, 0, - r, t, 0, - r,
 			- t, 0, r, t, 0, r
 		];
@@ -38451,7 +38451,7 @@ class MeshStandardMaterial extends Material {
  *
  * - Anisotropy: Ability to represent the anisotropic property of materials
  * as observable with brushed metals.
- * - Clearcoat: Some materials â€” like car paints, carbon fiber, and wet surfaces â€” require
+ * - Clearcoat: Some materials — like car paints, carbon fiber, and wet surfaces — require
  * a clear, reflective layer on top of another layer that may be irregular or rough.
  * Clearcoat approximates this effect, without the need for a separate transparent surface.
  * - Iridescence: Allows to render the effect where hue varies  depending on the viewing
@@ -45698,7 +45698,7 @@ class SpotLight extends Light {
 	get power() {
 
 		// compute the light's luminous power (in lumens) from its intensity (in candela)
-		// by convention for a spotlight, luminous power (lm) = Ï€ * luminous intensity (cd)
+		// by convention for a spotlight, luminous power (lm) = π * luminous intensity (cd)
 		return this.intensity * Math.PI;
 
 	}
@@ -45923,7 +45923,7 @@ class PointLight extends Light {
 	get power() {
 
 		// compute the light's luminous power (in lumens) from its intensity (in candela)
-		// for an isotropic light source, luminous power (lm) = 4 Ï€ luminous intensity (cd)
+		// for an isotropic light source, luminous power (lm) = 4 π luminous intensity (cd)
 		return this.intensity * 4 * Math.PI;
 
 	}
@@ -46596,19 +46596,19 @@ class SphericalHarmonics3 {
 		const coeff = this.coefficients;
 
 		// band 0
-		target.copy( coeff[ 0 ] ).multiplyScalar( 0.886227 ); // Ï€ * 0.282095
+		target.copy( coeff[ 0 ] ).multiplyScalar( 0.886227 ); // π * 0.282095
 
 		// band 1
-		target.addScaledVector( coeff[ 1 ], 2.0 * 0.511664 * y ); // ( 2 * Ï€ / 3 ) * 0.488603
+		target.addScaledVector( coeff[ 1 ], 2.0 * 0.511664 * y ); // ( 2 * π / 3 ) * 0.488603
 		target.addScaledVector( coeff[ 2 ], 2.0 * 0.511664 * z );
 		target.addScaledVector( coeff[ 3 ], 2.0 * 0.511664 * x );
 
 		// band 2
-		target.addScaledVector( coeff[ 4 ], 2.0 * 0.429043 * x * y ); // ( Ï€ / 4 ) * 1.092548
+		target.addScaledVector( coeff[ 4 ], 2.0 * 0.429043 * x * y ); // ( π / 4 ) * 1.092548
 		target.addScaledVector( coeff[ 5 ], 2.0 * 0.429043 * y * z );
-		target.addScaledVector( coeff[ 6 ], 0.743125 * z * z - 0.247708 ); // ( Ï€ / 4 ) * 0.315392 * 3
+		target.addScaledVector( coeff[ 6 ], 0.743125 * z * z - 0.247708 ); // ( π / 4 ) * 0.315392 * 3
 		target.addScaledVector( coeff[ 7 ], 2.0 * 0.429043 * x * z );
-		target.addScaledVector( coeff[ 8 ], 0.429043 * ( x * x - y * y ) ); // ( Ï€ / 4 ) * 0.546274
+		target.addScaledVector( coeff[ 8 ], 0.429043 * ( x * x - y * y ) ); // ( π / 4 ) * 0.546274
 
 		return target;
 
@@ -50590,7 +50590,7 @@ class PositionalAudio extends Audio {
 
 	/**
 	 * Defines the reference distance for reducing volume as the audio source moves
-	 * further from the listener â€“ i.e. the distance at which the volume reduction
+	 * further from the listener – i.e. the distance at which the volume reduction
 	 * starts taking effect.
 	 *
 	 * @param {number} value - The reference distance to set.
